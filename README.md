@@ -147,4 +147,4 @@ Older changes are documented in [CHANGELOG_OLD.md](CHANGELOG_OLD.md).
 ## License
 [MIT License](LICENSE)
 
-Copyright (c) 2026 softwarecrash <dev/null@softwarecrash.de>
+Copyright (c) 2026-2027 softwarecrash <dev/null@softwarecrash.de>
